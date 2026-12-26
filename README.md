@@ -1,6 +1,6 @@
 # RF Interference Analysis
 
-Experiments in planning a wireless network buildout, combining radio frequency (RF) interference with net present value (NPV). This repository holds the development versions; `Site_Planning` has the later code.
+Experiments in planning a wireless network buildout, combining radio frequency (RF) interference with net present value (NPV). This repository holds the development versions; [Site_Planning](https://github.com/mdnorris/Site_Planning) has the later code, and [tower_selection](https://github.com/mdnorris/tower_selection) is the shortest version to read first.
 
 ## Files
 
